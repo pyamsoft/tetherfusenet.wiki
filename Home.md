@@ -1,3 +1,6 @@
+# Known Not Working Apps
+See the list of known apps [here](https://github.com/pyamsoft/tetherfi/wiki/Known-Not-Working)
+
 # FAQs
 
 Some common or confusing issues:
