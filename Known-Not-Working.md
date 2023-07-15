@@ -21,3 +21,8 @@ Sending works fine, but is kinda slow
 Refresh the page manually to see new messages
 
 Lame, I know, sorry. But for now this is the best I can do seeing that Facebook actively does not want you on a proxy (probably so they can track the device and whatnot, as Facebook does).
+
+
+#### Android Auto (Carplay)
+
+Carplay uses Wi-Fi direct, we use Wi-Fi Direct, and there can be only one. It seems like if you try to use TetherFi while using Carplay, it doesn't work because of this clash of ownership over the Wi-Fi direct group.
