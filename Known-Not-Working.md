@@ -5,7 +5,7 @@ Always try using your device's web browser (which always honors Android proxy se
 Specific apps that are known to have issues are as follows:
 
 ## Anything using UDP  
-    Stuff like games and some streaming services will use UDP and thus not work.
+Stuff like games and some streaming services will use UDP and thus not work.
 
 
 
