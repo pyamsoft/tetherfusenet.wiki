@@ -7,6 +7,8 @@ Specific apps that are known to have issues are as follows:
 ## Anything using UDP  
 Stuff like games and some streaming services will use UDP and thus not work.
 
+## Anything using Websockets (wss)  
+These are usually things like realtime chat apps and other things that require a realtime connection.
 
 
 ### Facebook Messenger  
