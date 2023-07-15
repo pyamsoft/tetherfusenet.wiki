@@ -1,6 +1,8 @@
-Always try using your device's web browser (which always honors Android proxy settings) to see if you are still able to access things.
+Some apps just do not work sadly. As the user there is generally very little you can do. If TetherFi can connect you to the Internet on your device, things will either "work" or "not work".
 
+You may be able to work-around some of these app specific issues by using the Mobile Website version if your app has one (the app on your device that is marked as the Default Web Browser plays nicer with proxy setups than other apps do), but there is very little that I can do as the developer of TetherFi to make your other third-party application start working.
 
+# Known Apps With Issues
 
 Specific apps that are known to have issues are as follows:
 
