@@ -30,3 +30,6 @@ $ export https_proxy="https://192.168.49.1:8228"
 $ export HTTP_PROXY="http://192.168.49.1:8228"
 $ export HTTPS_PROXY="https://192.168.49.1:8228"
 ```
+
+A CLI program may not respect these global options though and may provide its own method for
+configuring proxy connections.
