@@ -3,6 +3,10 @@
 You want to set up a MANUAL proxy for both HTTP and HTTPS. Your `URL` and `Port` should be
 provided by the TetherFi app on the Hotspot status screen when it is running.
 
+## Windows
+![Proxy Manual Configuration](https://github.com/pyamsoft/tetherfi/assets/7267458/0d0bf0f6-64af-4593-b497-43ffbd3be98b)
+
+
 ## Linux
 
 ### GUI
