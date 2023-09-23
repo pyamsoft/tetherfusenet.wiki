@@ -11,8 +11,8 @@ provided by the TetherFi app on the Hotspot status screen when it is running.
 
 ### GUI
 
-Depending on your desktop environment, your options may visually appear different.
-Configuration though is the same.
+You should set the Proxy settings in the Network -> Details panel.
+
 ![Proxy Manual Configuration](https://github.com/pyamsoft/tetherfi/assets/7267458/bdf2cb5d-5dbb-4a49-a9e5-0cf274aca233)
 
 
@@ -44,6 +44,7 @@ configuring proxy connections.
 
 Depending on your desktop environment, your options may visually appear different.
 Configuration though is the same.
+
 ![Proxy Manual Configuration](https://github.com/pyamsoft/tetherfi/assets/7267458/bb15da31-db98-45f3-8f2d-6a0db01ce352)
 
 
