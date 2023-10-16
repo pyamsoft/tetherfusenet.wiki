@@ -4,7 +4,7 @@ See the dedicated page [here](https://github.com/pyamsoft/tetherfi/wiki/Setup-A-
 # Known Not Working Apps
 See the list of known apps [here](https://github.com/pyamsoft/tetherfi/wiki/Known-Not-Working)
 
-# Captuing Developer Logs
+# Capturing Developer Logs
 To capture developer logs to help with crash reporting or debugging, see
 [here](https://github.com/pyamsoft/tetherfi/wiki/Capturing-Developer-Logs)
 
