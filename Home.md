@@ -4,6 +4,10 @@ See the dedicated page [here](https://github.com/pyamsoft/tetherfi/wiki/Setup-A-
 # Known Not Working Apps
 See the list of known apps [here](https://github.com/pyamsoft/tetherfi/wiki/Known-Not-Working)
 
+# Captuing Developer Logs
+To capture developer logs to help with crash reporting or debugging, see
+[here](https://github.com/pyamsoft/tetherfi/wiki/Capturing-Developer-Logs)
+
 # Make the Hotspot Run All the Time
 
 If you run on an OS version that uses it's own "custom" battery management solution,
