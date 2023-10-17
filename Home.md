@@ -8,7 +8,7 @@ See the list of known apps [here](https://github.com/pyamsoft/tetherfi/wiki/Know
 To capture developer logs to help with crash reporting or debugging, see
 [here](https://github.com/pyamsoft/tetherfi/wiki/Capturing-Developer-Logs)
 
-# Capturing Developer Logs
+# Find Current App Version
 To view your current app version, see
 [here](https://github.com/pyamsoft/tetherfi/wiki/Find-Current-App-Version)
 
