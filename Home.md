@@ -8,8 +8,11 @@ See the list of known apps [here](https://github.com/pyamsoft/tetherfi/wiki/Know
 To capture developer logs to help with crash reporting or debugging, see
 [here](https://github.com/pyamsoft/tetherfi/wiki/Capturing-Developer-Logs)
 
-# Make the Hotspot Run All the Time
+# Capturing Developer Logs
+To view your current app version, see
+[here](https://github.com/pyamsoft/tetherfi/wiki/Find-Current-App-Version)
 
+# Make the Hotspot Run All the Time
 If you run on an OS version that uses it's own "custom" battery management solution,
 like Samsung for example, you should first "whitelist" the TetherFi app in the
 "custom" solution (Samsung's "Never Sleep" for example), and then ALSO whitelist the
