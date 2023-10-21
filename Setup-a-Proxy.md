@@ -68,3 +68,9 @@ $ export HTTPS_PROXY="https://192.168.49.1:8228"
 
 A CLI program may not respect these global options though and may provide its own method for
 configuring proxy connections.
+
+## Android
+
+You first need to connect to the Wi-Fi network, and then in to Manage
+Network and edit the Proxy Settings to Manual.
+<img src="https://github.com/pyamsoft/tetherfi/assets/7267458/106ec6df-399a-4e5b-9bba-3f255bf6353c" width="400" alt="Android Proxy Settings" />
