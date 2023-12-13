@@ -22,6 +22,12 @@ You need to disable Android OS Battery Optimization for the TetherFi app so
 that the Hotspot service can run all the time (or restart itself if it is killed).
 You can do this via the "Always Alive" option in the app, or via your device settings.
 
+### Randomly Slow Performance
+
+Your device may also be slowing down the Hotspot seemingly at random whenever TetherFi is
+not the currently active app on screen. See [this issue](https://github.com/pyamsoft/tetherfi/issues/250)
+for a potential cause and fix. Be sure to add the Quick Settings Tile!
+
 # FAQs
 
 Some common or confusing issues:
