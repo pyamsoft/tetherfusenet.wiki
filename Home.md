@@ -36,7 +36,7 @@ Some common or confusing issues:
 [My phone is slow and hot when running TetherFi](https://github.com/pyamsoft/tetherfi/issues/184)  
 [How do I connect to the Hotspot on Windows?](https://github.com/pyamsoft/tetherfi/issues/125)  
 [Buggy when switching VPN servers](https://github.com/pyamsoft/tetherfi/issues/190)  
-[Are you sure you configured the proxy?](https://github.com/pyamsoft/tetherfi/issues/194)
+[Are you sure you configured the proxy?](https://github.com/pyamsoft/tetherfi/issues/194)  
 [Hotspot gets very slow sometimes](https://github.com/pyamsoft/tetherfi/issues/250)
 
 # Community Documentation
