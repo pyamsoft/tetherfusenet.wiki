@@ -28,6 +28,10 @@ Your device may also be slowing down the Hotspot seemingly at random whenever Te
 not the currently active app on screen. See [this issue](https://github.com/pyamsoft/tetherfi/issues/250)
 for a potential cause and fix. Be sure to add the Quick Settings Tile!
 
+Version 39 and above implement an Android Foreground Service and thus should not need the "Quick-Tile" 
+or Battery Optimization work around to run reliably. Please ensure you are always on the latest version
+of TetherFi! Thanks!
+
 # FAQs
 
 Some common or confusing issues:
