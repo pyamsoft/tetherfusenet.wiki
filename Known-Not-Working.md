@@ -12,10 +12,19 @@ Stuff like games and some streaming services will use UDP and thus not work.
 - Hulu
 
 ## Anything using Websockets (wss)  
-These are usually things like realtime chat apps and other things that require a realtime connection.
+These are usually things like realtime chat apps and other things that require a realtime connection.  
+Apps that do seem to work however include LINE and Discord (tested while on a flight). 
+
+### YouTube
+The YouTube app does not work, but the mobile website version does. Oddly enough, ads in the YouTube app
+do load, just the video does not. Weird.
+
+### Apple Email
+The default Email application on the iPhone uses IMAP for email server access which does not work over the
+TetherFi network proxy sadly :(
 
 
-### Facebook Messenger  
+### Facebook Messenger, Instagram, Threads  
 Weirdly enough, you can SEND messages, you just can't RECEIVE any (it is a little slow, I'll work to speed up the performance)
 
 What does seem to work though is using Messenger on a proxy through a mobile web browser (which always honors the Android Proxy settings), and using the Desktop version of the mobile website. Weird - but for now it seems to at least be one way to use Messenger on a phone via a proxy connection. Please note that the websocket doesn't seem to open correctly, so you may not see messages in real time - but refreshing the page (lame) will deliver the new messages.
