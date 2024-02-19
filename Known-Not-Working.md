@@ -11,6 +11,10 @@ Stuff like games and some streaming services will use UDP and thus not work.
 - Steam
 - Hulu
 
+## Xbox, Playstation, and Nintendo Switch online features
+Since online gaming uses UDP, using TetherFi to provide online connection to consoles is
+not able to be supported.
+
 ## Anything using Websockets (wss)  
 These are usually things like realtime chat apps and other things that require a realtime connection.  
 Apps that do seem to work however include LINE and Discord (tested while on a flight). 
