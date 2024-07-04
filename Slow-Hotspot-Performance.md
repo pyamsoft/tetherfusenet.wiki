@@ -10,5 +10,5 @@ That being said, there are some settings you can adjust from TetherFi that have 
 - Try changing the Broadcast Frequency between 2.4GHz and 5GHz (some people report faster speeds on 2.4GHz)
 - Enable both "Wake Locks"
 - Enable the "Idle Timeout" behavior tweak
-- Restart your phone and/or your connecting device
-- Toggle airplane mode, WiFi, and Bluetooth on and off multiple times on your phone.
+- Restart your hotspot device and/or your connecting device
+- Toggle airplane mode, WiFi, and Bluetooth on and off multiple times on your hotspot device.
