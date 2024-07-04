@@ -1,5 +1,3 @@
-# Slow Hotspot Performance
-
 I know, it's annoying. Unfortunately, IF the hotspot "works" for you (you are able to connect to the hotspot from another device and access a normal webpage like [Google](https://google.com)), then there is very little that TetherFi can control after that point.
 
 Most speed issues are related to either your phone's data speed at the current moment, or the fact that all connections are just "slightly" slower because it's travelling through your phone device as a "middleman"
