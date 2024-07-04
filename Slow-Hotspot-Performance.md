@@ -12,3 +12,9 @@ That being said, there are some settings you can adjust from TetherFi that have 
 - Enable the "Idle Timeout" behavior tweak
 - Restart your hotspot device and/or your connecting device
 - Toggle Airplane Mode, Wi-Fi, and Bluetooth on and off multiple times on your hotspot device.
+
+## Related Issues
+
+The community have sometimes experienced your issue and solved it together. The following issues may be related to slow Hotspot speed:
+
+[351](https://github.com/pyamsoft/TetherFi/issues/351)
