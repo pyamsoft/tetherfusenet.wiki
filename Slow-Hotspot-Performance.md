@@ -1,0 +1,14 @@
+# Slow Hotspot Performance
+
+I know, it's annoying. Unfortunately, IF the hotspot "works" for you (you are able to connect to the hotspot from another device and access a normal webpage like [Google](https://google.com)), then there is very little that TetherFi can control after that point.
+
+Most speed issues are related to either your phone's data speed at the current moment, or the fact that all connections are just "slightly" slower because it's travelling through your phone device as a "middleman"
+
+That being said, there are some settings you can adjust from TetherFi that have shown benefits for some people:
+
+- Enable the "Always Alive" tweak (disable Battery Optimizataion)
+- Try changing the Broadcast Frequency between 2.4GHz and 5GHz (some people report faster speeds on 2.4GHz)
+- Enable both "Wake Locks"
+- Enable the "Idle Timeout" behavior tweak
+- Restart your phone and/or your connecting device
+- Toggle airplane mode, WiFi, and Bluetooth on and off multiple times on your phone.
