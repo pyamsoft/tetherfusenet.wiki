@@ -4,12 +4,13 @@ Most speed issues are related to either your phone's data speed at the current m
 
 That being said, there are some settings you can adjust from TetherFi that have shown benefits for some people:
 
+- Plug this device into power and make sure it is charging.
 - Enable the "Always Alive" tweak (disable Battery Optimizataion)
 - Try changing the Broadcast Frequency between 2.4GHz and 5GHz (some people report faster speeds on 2.4GHz)
 - Enable both "Wake Locks"
 - Enable the "Idle Timeout" behavior tweak
-- Restart your hotspot device and/or your connecting device
-- Toggle Airplane Mode, Wi-Fi, and Bluetooth on and off multiple times on your hotspot device.
+- Restart this device and/or your connecting device
+- Toggle Airplane Mode, Wi-Fi, and Bluetooth on and off multiple times on this device.
 
 ## Related Issues
 
