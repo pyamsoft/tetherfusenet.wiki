@@ -11,4 +11,4 @@ That being said, there are some settings you can adjust from TetherFi that have 
 - Enable both "Wake Locks"
 - Enable the "Idle Timeout" behavior tweak
 - Restart your hotspot device and/or your connecting device
-- Toggle airplane mode, WiFi, and Bluetooth on and off multiple times on your hotspot device.
+- Toggle Airplane Mode, Wi-Fi, and Bluetooth on and off multiple times on your hotspot device.
