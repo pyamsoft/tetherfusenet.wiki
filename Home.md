@@ -22,15 +22,10 @@ You need to disable Android OS Battery Optimization for the TetherFi app so
 that the Hotspot service can run all the time (or restart itself if it is killed).
 You can do this via the "Always Alive" option in the app, or via your device settings.
 
-### Randomly Slow Performance
+### Slow Hotspot Performance
 
-Your device may also be slowing down the Hotspot seemingly at random whenever TetherFi is
-not the currently active app on screen. See [this issue](https://github.com/pyamsoft/tetherfi/issues/250)
-for a potential cause and fix. Be sure to add the Quick Settings Tile!
-
-Version 39 and above implement an Android Foreground Service and thus should not need the "Quick-Tile" 
-or Battery Optimization work around to run reliably. Please ensure you are always on the latest version
-of TetherFi! Thanks!
+To diagnose slow hotspot performance, see
+[here](https://github.com/pyamsoft/tetherfi/wiki/Slow-Hotspot-Performance)
 
 # FAQs
 
@@ -41,7 +36,7 @@ Some common or confusing issues:
 [How do I connect to the Hotspot on Windows?](https://github.com/pyamsoft/tetherfi/issues/125)  
 [Buggy when switching VPN servers](https://github.com/pyamsoft/tetherfi/issues/190)  
 [Are you sure you configured the proxy?](https://github.com/pyamsoft/tetherfi/issues/194)  
-[Hotspot gets very slow sometimes](https://github.com/pyamsoft/tetherfi/issues/250)
+[Hotspot is very slow](https://github.com/pyamsoft/tetherfi/issues/315)
 
 # Community Documentation
 Members of the community may have experienced your problem before. Browse the list of
