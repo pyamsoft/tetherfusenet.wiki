@@ -8,9 +8,9 @@ That being said, there are some settings you can adjust from TetherFi that have 
 - Plug this device into power and make sure it is charging.
 - Enable the "Always Alive" tweak (disable Battery Optimizataion)
 - Try changing the Broadcast Frequency between 2.4GHz and 5GHz (some people report faster speeds on 2.4GHz)
-- Enable the "Idle Timeout" behavior tweak
-- Restart this device and/or your connecting device
 - Toggle Airplane Mode, Wi-Fi, and Bluetooth on and off multiple times on this device.
+- Make sure you are not incorrectly using "content blocking" on any devices.
+- Restart this device and/or your connecting device
 
 ## Related Issues
 
