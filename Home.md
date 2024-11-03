@@ -5,7 +5,7 @@ See the dedicated page [here](https://github.com/pyamsoft/tetherfi/wiki/Setup-A-
 See the list of known apps [here](https://github.com/pyamsoft/tetherfi/wiki/Known-Not-Working)
 
 # Hotspot Types
-For Wi-Fi Direct (default) see [here](https://github.com/pyamsoft/tetherfi/wiki/Preparing-a-Wi%E2%80%90Fi-Direct-Hotspot)
+For Wi-Fi Direct (default) see [here](https://github.com/pyamsoft/tetherfi/wiki/Preparing-a-Wi%E2%80%90Fi-Direct-Hotspot)  
 For USB Tethering (RNDIS) see [here](https://github.com/pyamsoft/tetherfi/wiki/Preparing-an-RNDIS-Direct-Hotspot)
 
 # Preferred Networks
