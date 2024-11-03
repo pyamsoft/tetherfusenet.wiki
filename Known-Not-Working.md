@@ -45,3 +45,6 @@ Lame, I know, sorry. But for now this is the best I can do seeing that Facebook 
 ### Android Auto (Carplay)
 
 Carplay uses Wi-Fi direct, we use Wi-Fi Direct, and there can be only one. It seems like if you try to use TetherFi while using Carplay, it doesn't work because of this clash of ownership over the Wi-Fi direct group.
+
+### Kizzy
+See [here](https://github.com/pyamsoft/tetherfi/issues/340)
