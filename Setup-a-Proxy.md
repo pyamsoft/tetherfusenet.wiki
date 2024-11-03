@@ -84,6 +84,7 @@ configuring proxy connections.
 
 You first need to connect to the Wi-Fi network, and then in to Manage
 Network and edit the Proxy Settings to Manual.
+
 <img src="https://github.com/pyamsoft/tetherfi/assets/7267458/106ec6df-399a-4e5b-9bba-3f255bf6353c" width="400" alt="Android Proxy Settings" />
 
 ### SOCKS / SOCKS4 / SOCKS5 / SOCKS4A / SOCKS5H
