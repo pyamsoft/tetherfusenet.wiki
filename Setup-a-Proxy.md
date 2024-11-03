@@ -4,7 +4,7 @@ These instructions apply to all hotspot types. For setting up a specific hotspot
 
 ## Hotspot Type
 
-For Wi-Fi Direct (default) see [here]()  
+For Wi-Fi Direct (default) see [here](https://github.com/pyamsoft/tetherfi/wiki/Preparing-a-Wi%E2%80%90Fi-Direct-Hotspot)  
 For USB Tethering (RNDIS) see [here]()
 
 ## Proxy Setup Instructions
