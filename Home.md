@@ -4,6 +4,9 @@ See the dedicated page [here](https://github.com/pyamsoft/tetherfi/wiki/Setup-A-
 # Known Not Working Apps
 See the list of known apps [here](https://github.com/pyamsoft/tetherfi/wiki/Known-Not-Working)
 
+# TetherFi and Preferred Networks
+Read a bit about how TetherFi works and what preferred networks are [here](https://github.com/pyamsoft/tetherfi/wiki/Preferred-Network)
+
 # Capturing Developer Logs
 To capture developer logs to help with crash reporting or debugging, see
 [here](https://github.com/pyamsoft/tetherfi/wiki/Capturing-Developer-Logs)
