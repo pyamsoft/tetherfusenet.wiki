@@ -9,7 +9,6 @@ That being said, there are some settings you can adjust from TetherFi that have 
 - Enable the "Always Alive" tweak (disable Battery Optimizataion)
 - Try changing the Broadcast Frequency between 2.4GHz and 5GHz (some people report faster speeds on 2.4GHz)
 - Toggle Airplane Mode, Wi-Fi, and Bluetooth on and off multiple times on this device.
-- Make sure you are not incorrectly using "content blocking" on any devices.
 - Enable "Max Performance" mode in Power Balance expert settings
   - "Max Performance" will have TetherFi accept connections immediately instead of waiting for a thread to open up.
   - This setting can potentially increase battery and memory usage if the device is handling many connections
