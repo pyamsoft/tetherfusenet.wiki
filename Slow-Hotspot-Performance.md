@@ -11,7 +11,7 @@ That being said, there are some settings you can adjust from TetherFi that have 
 - Toggle Airplane Mode, Wi-Fi, and Bluetooth on and off multiple times on this device.
 - Make sure you are not incorrectly using "content blocking" on any devices.
 - Enable "Max Performance" mode in Power Balance expert settings
-- Reduce the Socket Timeout expert setting to 10 or even 3 seconds
+- Reduce the "Socket Timeout" expert setting to 10 or even 3 seconds
 - Restart this device and/or your connecting device
 
 ## Related Issues
