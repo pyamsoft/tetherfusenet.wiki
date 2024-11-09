@@ -10,6 +10,8 @@ That being said, there are some settings you can adjust from TetherFi that have 
 - Try changing the Broadcast Frequency between 2.4GHz and 5GHz (some people report faster speeds on 2.4GHz)
 - Toggle Airplane Mode, Wi-Fi, and Bluetooth on and off multiple times on this device.
 - Make sure you are not incorrectly using "content blocking" on any devices.
+- Enable "Max Performance" mode in Power Balance settings
+- Reduce the Socket Timeout to 10 or even 3 seconds
 - Restart this device and/or your connecting device
 
 ## Related Issues
