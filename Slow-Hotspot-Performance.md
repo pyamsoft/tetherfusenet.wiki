@@ -11,7 +11,11 @@ That being said, there are some settings you can adjust from TetherFi that have 
 - Toggle Airplane Mode, Wi-Fi, and Bluetooth on and off multiple times on this device.
 - Make sure you are not incorrectly using "content blocking" on any devices.
 - Enable "Max Performance" mode in Power Balance expert settings
+  - "Max Performance" will have TetherFi accept connections immediately instead of waiting for a thread to open up.
+  - This setting can potentially increase battery and memory usage if the device is handling many connections
 - Reduce the "Socket Timeout" expert setting to 10 or even 3 seconds
+  - This will have the device aggressively close old connections to free up memory for active new ones
+  - This setting can potentially make bad-behaving or slow websites no longer work.
 - Restart this device and/or your connecting device
 
 ## Related Issues
