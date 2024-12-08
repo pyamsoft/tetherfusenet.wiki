@@ -24,6 +24,9 @@ To view your current app version, see
 To diagnose slow hotspot performance, see
 [here](https://github.com/pyamsoft/tetherfi/wiki/Slow-Hotspot-Performance)
 
+# Building TetherFi
+To build your own copy of TetherFi, see [here](https://github.com/pyamsoft/tetherfi/wiki/Building-TetherFi)
+
 # Make the Hotspot Run All the Time
 If you run on an OS version that uses it's own "custom" battery management solution,
 like Samsung for example, you should first "whitelist" the TetherFi app in the
@@ -33,9 +36,6 @@ app in the normal Android OS by disabling Battery Optimization as below:
 You need to disable Android OS Battery Optimization for the TetherFi app so
 that the Hotspot service can run all the time (or restart itself if it is killed).
 You can do this via the "Always Alive" option in the app, or via your device settings.
-
-# Building TetherFi
-To build your own copy of TetherFi, see [here](https://github.com/pyamsoft/tetherfi/wiki/Building-TetherFi)
 
 # FAQs
 
