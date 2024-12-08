@@ -1,33 +1,37 @@
-# Setup a Proxy
+# Good Faith and Due Diligence Expectation
+I expect contributors and issue creators to do a good-faith effort at due diligence. This project is a one-man hobby project that is community encouraged, but there are many more of you than there are of me. If you are creating an issue or PR, I expect that you have done a basic amount of due diligence such as reading the pinned issues and this Wiki, and searching the Wiki and issue history for anything already similar to your question/feature. I expect you to remain civil, and reserve the right to close issues or PRs that I believe to not be acting in good faith - with zero explanation. Thank you for your understanding.
+
+# Dedicated Wiki Pages
+
+## Setup a Proxy
 See the dedicated page [here](https://github.com/pyamsoft/tetherfi/wiki/Setup-A-Proxy)
 
-# Known Not Working Apps
+## Known Not Working Apps
 See the list of known apps [here](https://github.com/pyamsoft/tetherfi/wiki/Known-Not-Working)
 
-# Hotspot Types
+## Hotspot Types
 For Wi-Fi Direct (default) see [here](https://github.com/pyamsoft/tetherfi/wiki/Preparing-a-Wi%E2%80%90Fi-Direct-Hotspot)  
 For USB Tethering (RNDIS) see [here](https://github.com/pyamsoft/tetherfi/wiki/Preparing-an-RNDIS-Direct-Hotspot)
 
-# Preferred Networks
+## Preferred Networks
 Read a bit about how TetherFi works and what preferred networks are [here](https://github.com/pyamsoft/tetherfi/wiki/Preferred-Network)
 
-# Capturing Developer Logs
+## Capturing Developer Logs
 To capture developer logs to help with crash reporting or debugging, see
 [here](https://github.com/pyamsoft/tetherfi/wiki/Capturing-Developer-Logs)
 
-# Find Current App Version
+## Find Current App Version
 To view your current app version, see
 [here](https://github.com/pyamsoft/tetherfi/wiki/Find-Current-App-Version)
 
-# Slow Hotspot Performance
-
+## Slow Hotspot Performance
 To diagnose slow hotspot performance, see
 [here](https://github.com/pyamsoft/tetherfi/wiki/Slow-Hotspot-Performance)
 
-# Building TetherFi
+## Building TetherFi
 To build your own copy of TetherFi, see [here](https://github.com/pyamsoft/tetherfi/wiki/Building-TetherFi)
 
-# Make the Hotspot Run All the Time
+## Make the Hotspot Run All the Time
 If you run on an OS version that uses it's own "custom" battery management solution,
 like Samsung for example, you should first "whitelist" the TetherFi app in the
 "custom" solution (Samsung's "Never Sleep" for example), and then ALSO whitelist the
