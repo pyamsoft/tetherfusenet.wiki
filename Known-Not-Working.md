@@ -19,6 +19,12 @@ not able to be supported.
 These are usually things like realtime chat apps and other things that require a realtime connection.  
 Apps that do seem to work however include LINE and Discord (tested while on a flight). 
 
+## Discord or other Voice Chat/Calling Services
+
+Voice programs use technologies like UDP and WebRTC which the TetherFi proxy does not have support for currently.
+Also, various third party websites like Discord or Facebook just plain do NOT like proxies and they will actively
+attempt to block us from accessing the services.
+
 ### YouTube
 The YouTube app does not work, but the mobile website version does. Oddly enough, ads in the YouTube app
 do load, just the video does not. Weird.
@@ -35,11 +41,12 @@ What does seem to work though is using Messenger on a proxy through a mobile web
 
 For now, unless I can figure something out, you'll have to
 
-Use mobile web browser in desktop mode
-Sending works fine, but is kinda slow
-Refresh the page manually to see new messages
+Use mobile web browser in desktop mode  
+Sending works fine, but is kinda slow  
+Refresh the page manually to see new messages  
 
-Lame, I know, sorry. But for now this is the best I can do seeing that Facebook actively does not want you on a proxy (probably so they can track the device and whatnot, as Facebook does).
+Lame, I know, sorry. 
+But for now this is the best I can do seeing that Facebook actively does not want you on a proxy (probably so they can track the device and whatnot, as Facebook does).
 
 
 ### Android Auto (Carplay)
