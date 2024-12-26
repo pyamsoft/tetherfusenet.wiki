@@ -25,16 +25,15 @@ Voice programs use technologies like UDP and WebRTC which the TetherFi proxy doe
 Also, various third party websites like Discord or Facebook just plain do NOT like proxies and they will actively
 attempt to block us from accessing the services.
 
-### YouTube
+## YouTube
 The YouTube app does not work, but the mobile website version does. Oddly enough, ads in the YouTube app
 do load, just the video does not. Weird.
 
-### Apple Email
+## Apple Email
 The default Email application on the iPhone uses IMAP for email server access which does not work over the
 TetherFi network proxy sadly :(
 
-
-### Facebook Messenger, Instagram, Threads  
+## Facebook Messenger, Instagram, Threads  
 Weirdly enough, you can SEND messages, you just can't RECEIVE any (it is a little slow, I'll work to speed up the performance)
 
 What does seem to work though is using Messenger on a proxy through a mobile web browser (which always honors the Android Proxy settings), and using the Desktop version of the mobile website. Weird - but for now it seems to at least be one way to use Messenger on a phone via a proxy connection. Please note that the websocket doesn't seem to open correctly, so you may not see messages in real time - but refreshing the page (lame) will deliver the new messages.
@@ -49,9 +48,9 @@ Lame, I know, sorry.
 But for now this is the best I can do seeing that Facebook actively does not want you on a proxy (probably so they can track the device and whatnot, as Facebook does).
 
 
-### Android Auto (Carplay)
+## Android Auto (Carplay)
 
 Carplay uses Wi-Fi direct, we use Wi-Fi Direct, and there can be only one. It seems like if you try to use TetherFi while using Carplay, it doesn't work because of this clash of ownership over the Wi-Fi direct group.
 
-### Kizzy
+## Kizzy
 See [here](https://github.com/pyamsoft/tetherfi/issues/340)
