@@ -10,6 +10,9 @@ I expect you to remain civil, and reserve the right to close issues or PRs that 
 ## Setup a Proxy
 See the dedicated page [here](https://github.com/pyamsoft/tetherfi/wiki/Setup-A-Proxy)
 
+## Fun with TetherFi
+See some fun nerdy things you can do with TetherFi [here](https://github.com/pyamsoft/tetherfi/wiki/Fun-With-TetherFi)
+
 ## Known Not Working Apps
 See the list of known apps [here](https://github.com/pyamsoft/tetherfi/wiki/Known-Not-Working)
 
