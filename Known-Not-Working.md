@@ -53,3 +53,7 @@ Carplay uses Wi-Fi direct, we use Wi-Fi Direct, and there can be only one. It se
 
 ### Kizzy
 See [here](https://github.com/pyamsoft/tetherfi/issues/340)
+
+
+## Fun with TetherFi
+Sadly not everyhing is compatible, but see some fun nerdy things you can do with TetherFi [here](https://github.com/pyamsoft/tetherfi/wiki/Fun-With-TetherFi)
