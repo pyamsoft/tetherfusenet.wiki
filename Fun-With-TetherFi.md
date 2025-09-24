@@ -2,12 +2,12 @@
 
 Just some fun things you can do with a proxy TetherFi connection.
 
-## SSH Tunneling
-
 ### A Note for SSH
 SSH is a "long lived" connection, so it expects to NOT have a timeout set.
 Be sure in TetherFi -> Behavior -> Socket Timeout you set the timeout setting to `No Timeout` or your SSH connection
 may be closed randomly.
+
+## SSH Tunneling
 
 The `ssh` client on Unixlike systems has a command flag `-L` which allows it to forward connections from one machine to another.
 You can use this for fun things like tunneling SSH or RDP connections over the TetherFi proxy server.
@@ -23,12 +23,6 @@ This will connect to `myremoteserver` as the user `myuser` using the identity (S
 In order to connect, the `socat` command will forward all proxy commands over to TetherFi running at `192.168.49.1` port `8228`
 
 ## RDP Tunneling
-
-
-### A Note for SSH
-SSH is a "long lived" connection, so it expects to NOT have a timeout set.
-Be sure in TetherFi -> Behavior -> Socket Timeout you set the timeout setting to `No Timeout` or your SSH connection
-may be closed randomly.
 
 Building off of the SSH example, you can do something like the following to use RDP over the proxy.
 In this example, I am using my preferred RDP client, [Remmina](https://remmina.org). We can first setup an SSH tunnel:
