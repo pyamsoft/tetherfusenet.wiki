@@ -16,7 +16,9 @@ For example, let us assume you are connected to TetherFi at IP `192.168.49.1` on
 Let's assume you've got a valid SSH identify file at `~/myidentity` and you also have either `socat` or `proxytunnel` installed.
 
 ```bash
-$ ssh -i ~/myidentity -o "ProxyCommand /usr/bin/socat STDIO PROXY:192.168.49.1:%h:%p,proxyport=8228" myuser@myremoteserver
+$ ssh -i ~/myidentity \
+  -o "ProxyCommand /usr/bin/socat STDIO PROXY:192.168.49.1:%h:%p,proxyport=8228" \
+  myuser@myremoteserver
 ```
 
 This will connect to `myremoteserver` as the user `myuser` using the identity (SSH private key) held at `~/myidentity`.
@@ -28,7 +30,10 @@ Building off of the SSH example, you can do something like the following to use 
 In this example, I am using my preferred RDP client, [Remmina](https://remmina.org). We can first setup an SSH tunnel:
 
 ```bash
-$ ssh -i ~/myidentity -o "ProxyCommand /usr/bin/socat STDIO PROXY:192.168.49.1:%h:%p,proxyport=8228" -L 12345:myremoteserver:3389 myuser@myremoteserver
+$ ssh -i ~/myidentity \
+  -o "ProxyCommand /usr/bin/socat STDIO PROXY:192.168.49.1:%h:%p,proxyport=8228" \
+  -L 12345:myremoteserver:3389 \
+  myuser@myremoteserver
 ```
 
 This will connect to `myremoteserver` as the user `myuser` using the identity (SSH private key) held at `~/myidentity`.
