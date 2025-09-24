@@ -106,4 +106,8 @@ Coming Soon
 Coming Soon
 
 #### Android
-Sadly, SOCKS is not supported by the Android OS at the system level. Individual apps may have support for SOCKS however, and these will be configurated on an app-by-app basis.
+Sadly, SOCKS is not supported by the Android OS at the system level. Individual apps may have support for SOCKS however, and these will be configured on an app-by-app basis.
+
+
+## Fun with TetherFi
+See some fun nerdy things you can do with TetherFi [here](https://github.com/pyamsoft/tetherfi/wiki/Fun-With-TetherFi)
