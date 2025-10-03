@@ -5,6 +5,11 @@ This project is a one-man hobby project that is community encouraged, but there 
 
 I expect you to remain civil, and reserve the right to close issues or PRs that I believe to not be acting in good faith - with zero explanation. Thank you for your understanding.
 
+
+---
+### [The Goal of TetherFi](https://github.com/pyamsoft/tetherfi/wiki/The-Goal-of-TetherFi)
+---
+
 # Dedicated Wiki Pages
 
 ## Setup a Proxy
