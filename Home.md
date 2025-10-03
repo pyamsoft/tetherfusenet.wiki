@@ -1,13 +1,15 @@
+---
+### [The Goal of TetherFi](https://github.com/pyamsoft/tetherfi/wiki/The-Goal-of-TetherFi)
+---
+
 # Good Faith and Due Diligence Expectation
 I expect contributors and issue creators to act in good-faith and to perform a basic level of due diligence beforehand.
+Please be kind and remember the human behind the screen.
 
 This project is a one-man hobby project that is community encouraged, but there are many more of you than there are of me. If you are creating an issue or PR, I expect that you have done a basic amount of due diligence such as reading the pinned issues and this Wiki, and searching the Wiki and issue history for anything already similar to your question/feature.
 
 I expect you to remain civil, and reserve the right to close issues or PRs that I believe to not be acting in good faith - with zero explanation. Thank you for your understanding.
 
-
----
-### [The Goal of TetherFi](https://github.com/pyamsoft/tetherfi/wiki/The-Goal-of-TetherFi)
 ---
 
 # Dedicated Wiki Pages
