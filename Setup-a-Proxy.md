@@ -9,11 +9,6 @@ For USB Tethering (RNDIS) see [here](https://github.com/pyamsoft/tetherfi/wiki/P
 
 ## Proxy Setup Instructions
 
-### HTTP / HTTPS
-
-You want to set up a MANUAL proxy for both HTTP and HTTPS. Your `URL` and `Port` should be
-provided by the TetherFi app on the Hotspot status screen when it is running.
-
 ### Testing a Connection
 
 Once you've setup your proxy with MANUAL settings, you may wish to test the validity of your connection.
@@ -22,6 +17,11 @@ To keep a complex topic simple, these are two different "network languages" and 
 *ping* will NEVER work even over a valid TetherFi proxy connection. You should instead attempt to navigate to a website, like
 [example.com](https://example.com) in your web browser. Please note that modern browsers may also use a technology called
 *DNS over HTTPS*, which must be set to **off** to browse properly with TetherFi
+
+### HTTP / HTTPS
+
+You want to set up a MANUAL proxy for both HTTP and HTTPS. Your `URL` and `Port` should be
+provided by the TetherFi app on the Hotspot status screen when it is running.
 
 #### Windows
 ![Proxy Manual Configuration](https://github.com/pyamsoft/tetherfi/assets/7267458/0d0bf0f6-64af-4593-b497-43ffbd3be98b)
@@ -98,7 +98,7 @@ Network and edit the Proxy Settings to Manual.
 
 ### SOCKS / SOCKS4 / SOCKS5 / SOCKS4A / SOCKS5H
 
-TetherFi versions above 50 have support for running a SOCKS proxy along side an HTTP proxy. By default, both are enabled.
+Newer versions of TetherFi have support for running a SOCKS proxy along side an HTTP proxy.
 
 SOCKS is a more technically inclined solution than a simple HTTP proxy is - and not every device supports SOCKS.  
 If you are investigating if your device supports SOCKS, specifically TetherFi requires a device that supports either SOCKS4a, or SOCKS5h.
