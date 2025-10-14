@@ -14,6 +14,15 @@ For USB Tethering (RNDIS) see [here](https://github.com/pyamsoft/tetherfi/wiki/P
 You want to set up a MANUAL proxy for both HTTP and HTTPS. Your `URL` and `Port` should be
 provided by the TetherFi app on the Hotspot status screen when it is running.
 
+### Testing a Connection
+
+Once you've setup your proxy with MANUAL settings, you may wish to test the validity of your connection.
+Please **do not use ping** to test. **ping** is a tool which speaks ICMP, but TetherFi as a proxy only speaks HTTP.
+To keep a complex topic simple, these are two different "network languages" and they are not compatible with each other.
+*ping* will NEVER work even over a valid TetherFi proxy connection. You should instead attempt to navigate to a website, like
+[example.com](https://example.com) in your web browser. Please note that modern browsers may also use a technology called
+*DNS over HTTPS*, which must be set to **off** to browse properly with TetherFi
+
 #### Windows
 ![Proxy Manual Configuration](https://github.com/pyamsoft/tetherfi/assets/7267458/0d0bf0f6-64af-4593-b497-43ffbd3be98b)
 
