@@ -1,8 +1,8 @@
 # Preferred Network
 
-TetherFi works by receiving requests from connecting devices and talking to the Internet "for them" like a middleman or a messenger - relaying information between your connecting device and the Internet on behalf of your connecting device.
+TetherFuseNet works by receiving requests from connecting devices and talking to the Internet "for them" like a middleman or a messenger - relaying information between your connecting device and the Internet on behalf of your connecting device.
 
-TetherFi from version 49 onward has the ability to select a Preferred Network, which will attempt to
+TetherFuseNet from version 49 onward has the ability to select a Preferred Network, which will attempt to
 influence which network your connection travels over.
 
 By default there are three options, the "Active Network", prefer "Wi-Fi" and prefer "Cellular Data".
