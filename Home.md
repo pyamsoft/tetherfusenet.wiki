@@ -1,5 +1,5 @@
 ---
-### [The Goal of TetherFi](https://github.com/pyamsoft/tetherfi/wiki/The-Goal-of-TetherFi)
+### [The Goal of TetherFuseNet](https://github.com/pyamsoft/tetherfusenet/wiki/The-Goal-of-TetherFuseNet)
 ---
 
 # Good Faith and Due Diligence Expectation
@@ -15,43 +15,43 @@ I expect you to remain civil, and reserve the right to close issues or PRs that 
 # Dedicated Wiki Pages
 
 ## Setup a Proxy
-See the dedicated page [here](https://github.com/pyamsoft/tetherfi/wiki/Setup-A-Proxy)
+See the dedicated page [here](https://github.com/pyamsoft/tetherfusenet/wiki/Setup-A-Proxy)
 
-## Fun with TetherFi
-See some fun nerdy things you can do with TetherFi [here](https://github.com/pyamsoft/tetherfi/wiki/Fun-With-TetherFi)
+## Fun with TetherFuseNet
+See some fun nerdy things you can do with TetherFuseNet [here](https://github.com/pyamsoft/tetherfusenet/wiki/Fun-With-TetherFuseNet)
 
 ## Known Not Working Apps
-See the list of known apps [here](https://github.com/pyamsoft/tetherfi/wiki/Known-Not-Working)
+See the list of known apps [here](https://github.com/pyamsoft/tetherfusenet/wiki/Known-Not-Working)
 
 ## Hotspot Types
-For Wi-Fi Direct (default) see [here](https://github.com/pyamsoft/tetherfi/wiki/Preparing-a-Wi%E2%80%90Fi-Direct-Hotspot)  
-For USB Tethering (RNDIS) see [here](https://github.com/pyamsoft/tetherfi/wiki/Preparing-an-RNDIS-Direct-Hotspot)
+For Wi-Fi Direct (default) see [here](https://github.com/pyamsoft/tetherfusenet/wiki/Preparing-a-Wi%E2%80%90Fi-Direct-Hotspot)  
+For USB Tethering (RNDIS) see [here](https://github.com/pyamsoft/tetherfusenet/wiki/Preparing-an-RNDIS-Direct-Hotspot)
 
 ## Preferred Networks
-Read a bit about how TetherFi works and what preferred networks are [here](https://github.com/pyamsoft/tetherfi/wiki/Preferred-Network)
+Read a bit about how TetherFuseNet works and what preferred networks are [here](https://github.com/pyamsoft/tetherfusenet/wiki/Preferred-Network)
 
 ## Capturing Developer Logs
 To capture developer logs to help with crash reporting or debugging, see
-[here](https://github.com/pyamsoft/tetherfi/wiki/Capturing-Developer-Logs)
+[here](https://github.com/pyamsoft/tetherfusenet/wiki/Capturing-Developer-Logs)
 
 ## Find Current App Version
 To view your current app version, see
-[here](https://github.com/pyamsoft/tetherfi/wiki/Find-Current-App-Version)
+[here](https://github.com/pyamsoft/tetherfusenet/wiki/Find-Current-App-Version)
 
 ## Slow Hotspot Performance
 To diagnose slow hotspot performance, see
-[here](https://github.com/pyamsoft/tetherfi/wiki/Slow-Hotspot-Performance)
+[here](https://github.com/pyamsoft/tetherfusenet/wiki/Slow-Hotspot-Performance)
 
-## Building TetherFi
-To build your own copy of TetherFi, see [here](https://github.com/pyamsoft/tetherfi/wiki/Building-TetherFi)
+## Building TetherFuseNet
+To build your own copy of TetherFuseNet, see [here](https://github.com/pyamsoft/tetherfusenet/wiki/Building-TetherFuseNet)
 
 ## Make the Hotspot Run All the Time
 If you run on an OS version that uses it's own "custom" battery management solution,
-like Samsung for example, you should first "whitelist" the TetherFi app in the
+like Samsung for example, you should first "whitelist" the TetherFuseNet app in the
 "custom" solution (Samsung's "Never Sleep" for example), and then ALSO whitelist the
 app in the normal Android OS by disabling Battery Optimization as below:
 
-You need to disable Android OS Battery Optimization for the TetherFi app so
+You need to disable Android OS Battery Optimization for the TetherFuseNet app so
 that the Hotspot service can run all the time (or restart itself if it is killed).
 You can do this via the "Always Alive" option in the app, or via your device settings.
 
@@ -59,15 +59,15 @@ You can do this via the "Always Alive" option in the app, or via your device set
 
 Some common or confusing issues:
 
-[How to setup a Proxy Configuration Script on Windows](https://github.com/pyamsoft/tetherfi/issues/185)  
-[My phone is slow and hot when running TetherFi](https://github.com/pyamsoft/tetherfi/issues/184)  
-[How do I connect to the Hotspot on Windows?](https://github.com/pyamsoft/tetherfi/issues/125)  
-[Buggy when switching VPN servers](https://github.com/pyamsoft/tetherfi/issues/190)  
-[Are you sure you configured the proxy?](https://github.com/pyamsoft/tetherfi/issues/194)  
-[Hotspot is very slow](https://github.com/pyamsoft/tetherfi/issues/315)
-[Building TetherFi](https://github.com/pyamsoft/tetherfi/issues/348)  
+[How to setup a Proxy Configuration Script on Windows](https://github.com/pyamsoft/tetherfusenet/issues/185)  
+[My phone is slow and hot when running TetherFuseNet](https://github.com/pyamsoft/tetherfusenet/issues/184)  
+[How do I connect to the Hotspot on Windows?](https://github.com/pyamsoft/tetherfusenet/issues/125)  
+[Buggy when switching VPN servers](https://github.com/pyamsoft/tetherfusenet/issues/190)  
+[Are you sure you configured the proxy?](https://github.com/pyamsoft/tetherfusenet/issues/194)  
+[Hotspot is very slow](https://github.com/pyamsoft/tetherfusenet/issues/315)
+[Building TetherFuseNet](https://github.com/pyamsoft/tetherfusenet/issues/348)  
 
 # Community Documentation
 Members of the community may have experienced your problem before. Browse the list of
-[documentation issues](https://github.com/pyamsoft/tetherfi/issues?q=label%3Adocumentation)
+[documentation issues](https://github.com/pyamsoft/tetherfusenet/issues?q=label%3Adocumentation)
 to see if your problem has already been solved!
