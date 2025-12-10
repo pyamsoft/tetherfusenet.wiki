@@ -2,7 +2,7 @@
 
 Please ensure you have the following when preparing a Wi-Fi Direct hotspot
 
-- Your hosting device (the one running the TetherFi application) has Wi-Fi on.
+- Your hosting device (the one running the TetherFuseNet application) has Wi-Fi on.
 - You have configured a valid DIRECT-TF network name from the status screen.
 - You have set a password of at least 8 characters.
 - You have a valid port number between 1025 and 65000
