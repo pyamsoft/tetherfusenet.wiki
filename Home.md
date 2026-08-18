@@ -23,6 +23,9 @@ See some fun nerdy things you can do with TetherFuseNet [here](https://github.co
 ## Known Not Working Apps
 See the list of known apps [here](https://github.com/pyamsoft/tetherfusenet/wiki/Known-Not-Working)
 
+## UDP support
+See the dedicated page for [UDP support](https://github.com/pyamsoft/tetherfusenet/wiki/UDP-Support-(Online-Gaming,-Chat))
+
 ## Hotspot Types
 For Wi-Fi Direct (default) see [here](https://github.com/pyamsoft/tetherfusenet/wiki/Preparing-a-Wi%E2%80%90Fi-Direct-Hotspot)  
 For USB Tethering (RNDIS) see [here](https://github.com/pyamsoft/tetherfusenet/wiki/Preparing-an-RNDIS-Direct-Hotspot)
