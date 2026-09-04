@@ -28,8 +28,8 @@ All Web Browsers have their *OWN* proxy settings pages, usually named "Network S
 application itself. They MUST be configured individually as they DO NOT respect the system proxy settings at all by default.
 
 #### Windows
-![Proxy Manual Configuration](https://github.com/pyamsoft/tetherfusenet/assets/7267458/0d0bf0f6-64af-4593-b497-43ffbd3be98b)
 
+![Proxy Manual Configuration](https://github.com/pyamsoft/tetherfusenet/assets/7267458/0d0bf0f6-64af-4593-b497-43ffbd3be98b)
 
 #### MacOS
 
@@ -39,8 +39,8 @@ You should set the Proxy settings in the Network -> Details panel.
 
 ![Proxy Manual Configuration](https://github.com/pyamsoft/tetherfusenet/assets/7267458/bdf2cb5d-5dbb-4a49-a9e5-0cf274aca233)
 
-
 ##### CLI
+
 On the command line, some programs will respect the environment option `http_proxy` and `https_proxy`.
 You must configure your shell as follows.
 ```bash
@@ -61,7 +61,6 @@ $ export HTTPS_PROXY="https://192.168.49.1:8228"
 A CLI program may not respect these global options though and may provide its own method for
 configuring proxy connections.
 
-
 #### Linux
 
 ##### GUI
@@ -71,8 +70,8 @@ Configuration though is the same.
 
 ![Proxy Manual Configuration](https://github.com/pyamsoft/tetherfusenet/assets/7267458/bb15da31-db98-45f3-8f2d-6a0db01ce352)
 
-
 ##### CLI
+
 On the command line, some programs will respect the environment option `http_proxy` and `https_proxy`.
 You must configure your shell as follows.
 ```bash
