@@ -23,6 +23,10 @@ To keep a complex topic simple, these are two different "network languages" and 
 You want to set up a MANUAL proxy for both HTTP and HTTPS. Your `URL` and `Port` should be
 provided by the TetherFuseNet app on the Hotspot status screen when it is running.
 
+#### Web Browsers
+All Web Browsers have their *OWN* proxy settings pages, usually named "Network Settings" or "Proxy Settings" within the
+application itself. They MUST be configured individually as they DO NOT respect the system proxy settings at all by default.
+
 #### Windows
 ![Proxy Manual Configuration](https://github.com/pyamsoft/tetherfusenet/assets/7267458/0d0bf0f6-64af-4593-b497-43ffbd3be98b)
 
