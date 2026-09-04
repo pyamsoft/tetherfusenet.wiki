@@ -105,14 +105,9 @@ If you are investigating if your device supports SOCKS, specifically TetherFuseN
 These specific SOCKS versions are needed because both 4a and 5h mean that DNS is resolved on the device running the SOCKS server.
 In many cases while you are using TetherFuseNet, your client device will not have access to a regular DNS server, so only these specific SOCKS protocols will work.
 
-#### Windows
-Coming Soon
+#### Windows, macOS, and Linux
 
-#### MacOS
-Coming Soon
-
-#### Linux
-Coming Soon
+Active discussion around SOCKS proxy configuration is ongoing in [this issue](https://github.com/pyamsoft/tetherfusenet/issues/101). pyamsoft apps does not make any single recommendation for a cross-platform supported SOCKS proxy client, but pyamsoft personally uses [ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) for personal machines, and is infact the maintainer of the [proxybridge-git](https://aur.archlinux.org/packages/proxybridge-git) PKGBUILD on the ArchLinux AUR.
 
 #### Android
 Sadly, SOCKS is not supported by the Android OS at the system level. Individual apps may have support for SOCKS however, and these will be configured on an app-by-app basis.
