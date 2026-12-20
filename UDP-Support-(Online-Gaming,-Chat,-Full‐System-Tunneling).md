@@ -1,4 +1,6 @@
-# UDP Support
+# UDP Support (Online Gaming, Chat, Full-System Tunneling)
+
+## SOCKS5 UDP-CONNECT
 
 By default using the HTTP proxy mode, your Android device will only support TCP connections. This is a super nerdy topic, but to keep things simple, TCP is used for "the normal Internet" and UDP is used for "specific things, like online video games, realtime chat, video calls, and other realtime activity". TCP is well supported in most devices and is by default what a device uses when it refers to "Proxy Connections".
 
@@ -10,7 +12,8 @@ On my own personal devices, I use [ProxyBridge](https://github.com/InterceptSuit
 
 [Use a VPN to tunnel all traffic to the UDP bridge](https://github.com/pyamsoft/tetherfusenet/issues/101#issuecomment-4350331035)
 
-----
+
+### DNS Resolution
 
 One important note is regarding DNS resolution from a device connected to the TetherFuseNet proxy.
 For many devices, the default DNS server assigned by the Wi-Fi Direct hotspot will NOT service DNS.
